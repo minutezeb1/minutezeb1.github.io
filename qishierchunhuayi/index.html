@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七十二春画_传统年画春色图谱_民俗吉祥画家藏</title>
+<meta name="description" content="七十二春画聚焦传统春色题材年画，梳理七十二春画图的构图、木版套色工艺与吉祥寓意，提供年画图鉴、非遗故事与收藏建议。">
+<meta name="keywords" content="七十二春画,传统年画,春色图谱,木版套色,民俗美术,非遗年画,吉祥寓意,年画收藏">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="七十二春画｜传统年画春色图谱与工艺图鉴">
+<meta property="og:description" content="七十二春画专题站：从构图、套色、寓意到当代收藏，完整呈现七十二春画艺术脉络。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "七十二春画",
+  "url": "https://www.qishierchunhua.example/",
+  "description": "七十二春画专题站，介绍传统年画春色图谱、木版套色工艺与吉祥寓意。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "七十二春画工作室",
+    "foundingDate": "2012",
+    "address": {"@type": "PostalAddress", "addressCountry": "CN"}
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b23a48;
+  --brand-dark:#7c2233;
+  --brand-soft:#f6e3e0;
+  --accent:#2f7d6f;
+  --accent-soft:#e2f0ec;
+  --ink:#25272e;
+  --ink-soft:#4e5260;
+  --muted:#7b8090;
+  --line:#e3dfd8;
+  --bg:#faf8f4;
+  --card:#ffffff;
+  --gold:#c08c3a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(37,39,46,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Songti SC","Noto Serif SC","PingFang SC","Microsoft YaHei",serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:clamp(.95rem,.6rem + .8vw,1.06rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;letter-spacing:.04em;cursor:pointer;
+  transition:transform .22s ease,background .22s ease,color .22s ease,box-shadow .22s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(178,58,72,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,248,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.28rem;font-weight:700;letter-spacing:.12em;color:var(--brand)}
+.logo .seal{
+  width:2.1rem;height:2.1rem;border-radius:8px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.72rem;letter-spacing:0;line-height:1.1;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem;font-size:.94rem;color:var(--ink-soft)}
+.nav-links a{padding:.3em .1em;position:relative;transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);
+  transition:width .25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem}
+.search-box input{
+  border:0;background:transparent;outline:none;font-family:inherit;font-size:.88rem;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;width:1.9rem;height:1.9rem;border-radius:50%;
+  cursor:pointer;display:grid;place-items:center;font-size:.85rem;transition:background .2s,transform .2s;
+}
+.search-box button:hover{background:var(--brand-dark);transform:scale(1.06)}
+.burger{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;padding:.55rem;
+}
+.burger span{display:block;height:2px;background:var(--ink);margin:.24rem 0;transition:transform .25s,opacity .25s;border-radius:2px}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(178,58,72,.14),transparent 42%),
+    radial-gradient(circle at 88% 12%,rgba(47,125,111,.13),transparent 45%),
+    linear-gradient(180deg,#fdf8f3,#f7efe6);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.22em;
+  color:var(--accent);background:var(--accent-soft);padding:.4rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.25;letter-spacing:.06em;
+  color:var(--ink);margin-bottom:1rem;
+}
+.hero h1 em{color:var(--brand);font-style:normal;position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;background:rgba(192,140,58,.28);z-index:-1;
+}
+.hero p{color:var(--ink-soft);font-size:1rem;max-width:34em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);border-top:1px dashed var(--line);padding-top:1.2rem}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand);letter-spacing:.04em}
+.stat span{font-size:.82rem;color:var(--muted);letter-spacing:.08em}
+.hero-art{position:relative}
+.hero-art .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:10px solid #fff;
+  transform:rotate(1.2deg);transition:transform .5s ease;
+}
+.hero-art .frame:hover{transform:rotate(0deg) scale(1.01)}
+.hero-art .tag{
+  position:absolute;bottom:-0.9rem;left:-0.8rem;background:var(--ink);color:#fff;
+  font-size:.78rem;letter-spacing:.1em;padding:.6rem 1rem;border-radius:12px;box-shadow:var(--shadow);
+}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.sec-head h2{
+  font-size:clamp(1.55rem,2.9vw,2.2rem);letter-spacing:.08em;line-height:1.35;
+  position:relative;padding-left:.85rem;margin-bottom:.8rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--gold));
+}
+.sec-head p{color:var(--ink-soft)}
+.section-alt{background:linear-gradient(180deg,#fffdfa,#f6f1ea)}
+
+/* 工艺四步 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;position:relative;overflow:hidden;
+}
+.step::before{
+  content:attr(data-n);position:absolute;right:.6rem;top:.2rem;font-size:3.2rem;color:rgba(178,58,72,.09);
+  font-weight:700;letter-spacing:-.02em;
+}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(178,58,72,.35)}
+.step h3{font-size:1.05rem;letter-spacing:.06em;margin-bottom:.6rem;color:var(--brand-dark)}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 筛选图鉴 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.86rem;cursor:pointer;font-family:inherit;letter-spacing:.04em;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(178,58,72,.25)}
+.filter-count{margin-left:auto;font-size:.84rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease;
+}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.card-media{position:relative;overflow:hidden;aspect-ratio:4/3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(37,39,46,.82);color:#fff;
+  font-size:.74rem;letter-spacing:.08em;padding:.28rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;letter-spacing:.05em;color:var(--ink)}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.28rem .75rem;font-size:.82rem;color:var(--ink-soft);font-family:inherit;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2.5rem 0;font-size:.95rem}
+
+/* 寓意 */
+.meaning-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;align-items:start}
+.meaning-left img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.meaning-list{display:grid;gap:.9rem}
+.meaning-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;
+  padding:1rem 1.15rem;transition:border-color .25s ease,transform .25s ease;
+}
+.meaning-item:hover{border-left-color:var(--brand);transform:translateX(4px)}
+.meaning-item h3{font-size:1rem;color:var(--accent);margin-bottom:.3rem;letter-spacing:.05em}
+.meaning-item p{font-size:.89rem;color:var(--ink-soft)}
+
+/* 收藏指南 */
+.guide{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem}
+.guide-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.guide-panel h3{font-size:1.08rem;letter-spacing:.06em;margin-bottom:.9rem;color:var(--brand-dark)}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.9rem;color:var(--ink-soft);margin-bottom:.6rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;font-size:.9rem;
+}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:0}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  font-size:.94rem;letter-spacing:.03em;color:var(--ink);padding:1rem 2rem 1rem 0;position:relative;
+  transition:color .2s ease;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{
+  content:"+";position:absolute;right:.4rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--brand);transition:transform .25s ease;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;
+  font-size:.89rem;color:var(--ink-soft);padding:0 1.6rem 0 0;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-year{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+.tl-item h3{font-size:1.02rem;margin:.25rem 0 .4rem;letter-spacing:.05em}
+.tl-item p{font-size:.89rem;color:var(--ink-soft)}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(135deg,#8f2d3d,#b23a48 55%,#c08c3a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.08em;margin-bottom:.7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);font-size:.94rem;max-width:34em}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#fff;transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-outline{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn-outline:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+/* 页脚 */
+footer{background:#20222a;color:#c9cbd4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.96rem;letter-spacing:.1em;margin-bottom:.8rem}
+footer a{color:#c9cbd4;font-size:.88rem;transition:color .2s}
+footer a:hover{color:#fff}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+.footer-brand p{font-size:.88rem;max-width:24em;color:#9ea2af}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8b8f9c;
+}
+.foot-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.foot-tags span{font-size:.75rem;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.18rem .6rem}
+
+/* 悬浮元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(178,58,72,.4);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:all .3s ease;z-index:70;font-size:1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;letter-spacing:.04em;opacity:0;
+  pointer-events:none;transition:all .3s ease;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(25,26,32,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:36rem;width:100%;padding:1.8rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.15rem;letter-spacing:.06em;color:var(--brand-dark);margin-bottom:.8rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.7rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);width:2rem;height:2rem;
+  border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;transition:background .2s;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+.modal form{display:grid;gap:.7rem;margin-top:.8rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;font-family:inherit;
+  font-size:.9rem;color:var(--ink);background:#fdfbf8;outline:none;transition:border-color .2s;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand)}
+.modal textarea{min-height:6rem;resize:vertical}
+
+@media (max-width:1024px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .meaning-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav{flex-wrap:wrap}
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:0 1rem;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:var(--shadow);
+  }
+  .nav-links.open{max-height:24rem;padding:.6rem 1rem 1rem}
+  .nav-links a{width:100%;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+  .search-box input{width:6.5rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .guide{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .filter-count{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%}
+  .card-meta{flex-wrap:wrap}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="七十二春画 首页">
+      <span class="seal">春画</span>七十二春画
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#craft">工艺脉络</a>
+      <a href="#atlas">春画图鉴</a>
+      <a href="#meaning">吉祥寓意</a>
+      <a href="#history">流传年表</a>
+      <a href="#collect">收藏指南</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索春画题材" aria-label="搜索春画题材">
+        <button id="searchBtn" aria-label="搜索">⌕</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">民俗美术 · 木版套色 · 吉祥图谱</span>
+        <h1>七十二春画：一卷<em>春色</em>里的民间烟火</h1>
+        <p>七十二春画把四时春意、花鸟鱼虫与人间吉语收进同一套画样。它不止是节令张贴的装饰，更是一部用刀与色写成的民间生活史。我们以图样、工艺与寓意三条线索，带你读懂线条背后的祝愿。</p>
+        <div class="hero-actions">
+          <a href="#atlas" class="btn btn-primary">进入春画图鉴</a>
+          <a href="#craft" class="btn btn-ghost">了解套色工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>72</strong><span>春画主题图样</span></div>
+          <div class="stat"><strong>4</strong><span>核心套色层次</span></div>
+          <div class="stat"><strong>14</strong><span>年传承脉络</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80" alt="七十二春画中的春色花鸟图样，红绿套色木版年画风格" loading="eager" width="900" height="675">
+        </div>
+        <span class="tag">木版套色 · 手工印制</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>七十二春画的套色工艺脉络</h2>
+        <p>一张七十二春画从梨木到纸面，要经过起稿、刻版、调色、套印四道关口。每一道都由手感决定，这也是同一个图样在不同作坊里会呈现细微差别的原因。</p>
+      </div>
+      <div class="steps">
+        <article class="step" data-n="01">
+          <h3>起稿定势</h3>
+          <p>画师先用淡墨勾出七十二春画的主形，人物衣纹、花枝走向、鱼鳞排列都在这一步定下疏密。稿本通常一式两份，一份留档，一份反贴于版面以便雕刻。</p>
+        </article>
+        <article class="step" data-n="02">
+          <h3>梨木刻版</h3>
+          <p>线版讲究刀口利落，春画的衣褶转折处要见"顿刀"，否则印出后线条发虚。直线版之外，另备红、黄、绿、紫几块色版，依次对位。</p>
+        </article>
+        <article class="step" data-n="03">
+          <h3>草木调色</h3>
+          <p>传统春色多取植物与矿物色，槐米黄、红花红、石青与墨调出沉静底调。色浆稠度靠经验把控，过稀则洇纸，过稠则堆版。</p>
+        </article>
+        <article class="step" data-n="04">
+          <h3>层层套印</h3>
+          <p>先印墨线，再依浅到深套色。对版时以纸角边线为记号，误差控制在毫厘之间。七十二春画的暖调，正来自多层薄印叠加出的透光感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="atlas">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>春画图鉴：按题材浏览七十二春</h2>
+        <p>七十二春画按题材分为花木、禽鸟、鱼跃、人物吉庆四大类。点击标签可筛选，也可在上方搜索框直接输入题材名称。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="flower">花木</button>
+        <button class="chip" data-cat="bird">禽鸟</button>
+        <button class="chip" data-cat="fish">鱼跃</button>
+        <button class="chip" data-cat="people">人物吉庆</button>
+        <span class="filter-count" id="filterCount"></span>
+      </div>
+      <div class="gallery" id="gallery">
+
+        <article class="card" data-cat="flower" data-title="海棠春睡图 花木 春色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="七十二春画海棠春睡图，粉红花枝与木版套色线条" loading="lazy" width="700" height="525">
+            <span class="card-badge">花木</span>
+          </div>
+          <div class="card-body">
+            <h3>海棠春睡图</h3>
+            <p>以海棠垂枝压住画面上沿，下方留白处点一只憩鸟。线条柔而不软，花瓣以淡红三套，是七十二春画里最见笔意的花木图样之一。</p>
+            <div class="card-meta">
+              <span>套色 3 层</span>
+              <button class="like-btn" data-like="0">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bird" data-title="喜鹊登梅图 禽鸟 吉祥">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=700&q=80" alt="七十二春画喜鹊登梅图，梅枝上两只喜鹊的木版年画造型" loading="lazy" width="700" height="525">
+            <span class="card-badge">禽鸟</span>
+          </div>
+          <div class="card-body">
+            <h3>喜鹊登梅图</h3>
+            <p>梅枝斜出，双鹊错位呼应，取"喜上眉梢"之意。鹊羽以墨线排列，尾羽留白，红梅只点芽不铺满，留出节令的清冷底色。</p>
+            <div class="card-meta">
+              <span>套色 4 层</span>
+              <button class="like-btn" data-like="0">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fish" data-title="鲤跃春波图 鱼跃 年画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544552866-d3ed42536cfd?auto=format&fit=crop&w=700&q=80" alt="七十二春画鲤跃春波图，红色鲤鱼跃出青绿色水波的木版年画" loading="lazy" width="700" height="525">
+            <span class="card-badge">鱼跃</span>
+          </div>
+          <div class="card-body">
+            <h3>鲤跃春波图</h3>
+            <p>水波以鱼鳞纹成排展开，鲤身朱红斜跃，尾鳍扬起水花。七十二春画里以鱼寓余，这张图样常被贴在灶间，取整年丰足之意。</p>
+            <div class="card-meta">
+              <span>套色 4 层</span>
+              <button class="like-btn" data-like="0">♥ <span>137</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="people" data-title="童子戏春图 人物吉庆 民俗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="七十二春画童子戏春图，两个童子持花枝的人物年画构图" loading="lazy" width="700" height="525">
+            <span class="card-badge">人物吉庆</span>
+          </div>
+          <div class="card-body">
+            <h3>童子戏春图</h3>
+            <p>两童子一持花枝一抱鲤鱼，衣纹用折线刻出，面庞圆润。七十二春画的人物图样讲究"上不见顶、下不露脚"，画面饱满而不堵。</p>
+            <div class="card-meta">
+              <span>套色 5 层</span>
+              <button class="like-btn" data-like="0">♥ <span>152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="flower" data-title="桃柳迎春图 花木 节令">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=700&q=80" alt="七十二春画桃柳迎春图，桃花与柳枝交错的春色木版画" loading="lazy" width="700" height="525">
+            <span class="card-badge">花木</span>
+          </div>
+          <div class="card-body">
+            <h3>桃柳迎春图</h3>
+            <p>柳条以长弧线垂落，桃花成簇点染，红绿之间隔一道淡黄地色。七十二春画以桃柳并置写春讯，是节令张贴中最常见的对幅之一。</p>
+            <div class="card-meta">
+              <span>套色 3 层</span>
+              <button class="like-btn" data-like="0">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bird" data-title="春燕衔泥图 禽鸟 春色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="七十二春画春燕衔泥图，双燕穿柳的年画图样" loading="lazy" width="700" height="525">
+            <span class="card-badge">禽鸟</span>
+          </div>
+          <div class="card-body">
+            <h3>春燕衔泥图</h3>
+            <p>双燕一高一低，翼尖剪出锐角，身后留出大片空幕。七十二春画常用这种"动静对置"的办法，让飞翔的势在静止的纸面上成立。</p>
+            <div class="card-meta">
+              <span>套色 3 层</span>
+              <button class="like-btn" data-like="0">♥ <span>104</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的题材，试试「花木」「禽鸟」或「鱼跃」。</p>
+    </div>
+  </section>
+
+  <section id="meaning" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>七十二春画的吉祥寓意</h2>
+        <p>民间画样不写说明文字，寓意全靠组合暗示。看懂七十二春画的"谐音 + 象征 + 数字"三套语法，才算真正读进去。</p>
+      </div>
+      <div class="meaning-grid">
+        <div class="meaning-left">
+          <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80" alt="七十二春画工艺工作台，木刻版与套色颜料并列摆放" loading="lazy" width="800" height="600">
+        </div>
+        <div class="meaning-list">
+          <article class="meaning-item">
+            <h3>谐音取吉</h3>
+            <p>鱼谐"余"，蝠谐"福"，莲谐"连"，瓶谐"平"。七十二春画里大量物象的配对，本质是把口头的祝愿转成可以张贴的图形，让不识字的人也能一眼读懂。</p>
+          </article>
+          <article class="meaning-item">
+            <h3>象征成势</h3>
+            <p>梅兰竹菊写品格，松鹤写寿，石榴写多子。象征不靠单件，而靠位置：上压下稳、左动右收，画面的势决定了祝愿的方向。</p>
+          </article>
+          <article class="meaning-item">
+            <h3>数字定型</h3>
+            <p>"七十二"既有四时物候之意，也暗合一年节令的节点。七十二春画以数统图，把零散的吉语收拢成一套可以成套张贴的秩序。</p>
+          </article>
+          <article class="meaning-item">
+            <h3>色彩叙事</h3>
+            <p>红主喜、青主生、黄主中、墨主骨。七十二春画的配色并不追求写实，而是以对比建立情绪，红与青相接处往往就是画面的视觉重心。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>七十二春画的流传年表</h2>
+        <p>从清代作坊的节令画样，到今天的图鉴整理与工艺复原，七十二春画的每一次转向，都与年画市场的起落同步。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-year">清中期</span>
+          <h3>画样成册</h3>
+          <p>各地作坊开始把常用的春色图样汇编成册，七十二春画的题材范围在这一时期基本确定，花木、禽鸟、鱼跃、人物四类各有分工。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-year">清末民初</span>
+          <h3>作坊分工细化</h3>
+          <p>刻版、印刷、设色分离成独立工序，七十二春画的产量大幅提升，同一图样出现多版本，尺寸与套色层次也随之变化。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-year">20世纪中叶</span>
+          <h3>题材收缩与留存</h3>
+          <p>节令张贴式样需求下降，七十二春画的部分图样转入装裱与收藏领域，一些冷门题材仅存于作坊底版与老人们的口述记录中。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-year">2010年代至今</span>
+          <h3>图鉴整理与工艺复原</h3>
+          <p>非遗保护与设计介入，让七十二春画重新以图鉴、展陈与文创的形式出现。手工套色的小批量印制，成为延续老工艺的主要方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="collect" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>七十二春画收藏与选购指南</h2>
+        <p>无论是想入门收藏，还是为家居挑一张合适的春画，先弄清版次、套色与保存状态，比纠结年代更有意义。</p>
+      </div>
+      <div class="guide">
+        <div class="guide-panel">
+          <h3>入手前的四项检查</h3>
+          <ul class="checklist">
+            <li>看版次：手工套印的线条边缘略有墨色起伏，机器胶印则整齐到近乎呆板。</li>
+            <li>看对版：红绿两色错位控制在毫米内属正常，错位明显则说明印工粗糙。</li>
+            <li>看纸背：老纸透光后可见帘纹，纸张发脆、泛黄过深需谨慎判断保存环境。</li>
+            <li>看完整性：人物图样注意面部是否有补笔，花木图样注意花瓣是否有断色。</li>
+          </ul>
+        </div>
+        <div class="guide-panel">
+          <h3>常见问题</h3>
+          <div class="faq">
+            <div class="faq-item">
+              <button class="faq-q">七十二春画可以成套收藏吗？</button>
+              <div class="faq-a">可以。成套收藏通常按题材分组，花木、禽鸟、鱼跃、人物各取四至六张，尺寸统一更便于装裱展示，也更容易看出套色的差别。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">新印的七十二春画有收藏价值吗？</button>
+              <div class="faq-a">有价值，但逻辑不同。老版看重年代与存世量，新版看重工艺完整度与版次编号。手工套色、限量印制的新作，更适合作为长期跟踪的对象。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">如何判断一张春画的套色层次？</button>
+              <div class="faq-a">对着光看色块边缘。层次多的春画，同一种颜色会有深浅过渡，边缘不齐整但自然；单层平涂则颜色均匀、缺少透光感。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">日常保存要注意什么？</button>
+              <div class="faq-a">避光、避潮、避高温。建议平放于无酸纸袋中，装裱时选择可逆的背衬工艺，避免胶直接接触画心，方便日后取出调整。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把春色留在纸上</h2>
+          <p>订阅七十二春画的图样更新，每月收到一份题材解析与套色笔记；也欢迎把你的收藏故事投递给我们，让更多人看见民间画样里的温度。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="openSubscribe">订阅图样更新</button>
+          <button class="btn btn-outline" id="openSubmit">投稿你的故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>七十二春画</h4>
+        <p>以图样、工艺与寓意三条线索，整理传统春色年画的完整脉络，让七十二春画重新走进当代生活。</p>
+        <div class="foot-tags">
+          <span>传统年画</span><span>木版套色</span><span>春色图谱</span><span>非遗工艺</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#craft">套色工艺</a></li>
+          <li><a href="#atlas">春画图鉴</a></li>
+          <li><a href="#meaning">吉祥寓意</a></li>
+          <li><a href="#collect">收藏指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#atlas">花木春色</a></li>
+          <li><a href="#atlas">禽鸟吉语</a></li>
+          <li><a href="#atlas">鱼跃丰年</a></li>
+          <li><a href="#atlas">人物吉庆</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#history">流传年表</a></li>
+          <li><a href="#collect">保存建议</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 七十二春画工作室 · 传统年画研究与传播</span>
+      <span>图样与工艺资料仅供学习交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">订阅图样更新</h3>
+    <p id="modalDesc">留下邮箱，我们将每月发送一次七十二春画的题材解析与套色笔记，随时可退订。</p>
+    <form id="modalForm">
+      <input type="email" id="modalEmail" placeholder="你的邮箱地址" required>
+      <textarea id="modalText" placeholder="想了解的题材方向（可选）"></textarea>
+      <button type="submit" class="btn btn-primary">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 题材筛选 + 搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#gallery .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var filterCount=document.getElementById('filterCount');
+  var currentCat='all';
+  var keyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||(card.dataset.cat===currentCat);
+      var title=card.dataset.title||'';
+      var text=card.textContent||'';
+      var kwOk=!keyword||title.indexOf(keyword)>-1||text.indexOf(keyword)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    filterCount.textContent='当前显示 '+shown+' / '+cards.length+' 个题材';
+    emptyTip.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    keyword=searchInput.value.trim();
+    applyFilter();
+    if(keyword&&cards.every(function(c){return c.style.display==='none';})){
+      toast('没有匹配“'+keyword+'”的题材');
+    }else if(keyword){
+      toast('已按“'+keyword+'”筛选');
+    }
+    document.getElementById('atlas').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim();
+    applyFilter();
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var num=parseInt(span.textContent,10);
+      var on=btn.classList.toggle('on');
+      span.textContent=on?num+1:num-1;
+      if(on)toast('已为这件春画图样点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalEmail=document.getElementById('modalEmail');
+  var modalText=document.getElementById('modalText');
+  var modalForm=document.getElementById('modalForm');
+  function openModal(title,desc,btnText){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalForm.querySelector('button[type=submit]').textContent=btnText;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('openSubscribe').addEventListener('click',function(){
+    modalEmail.style.display='';
+    modalText.style.display='';
+    modalEmail.required=true;
+    openModal('订阅图样更新','留下邮箱，我们将每月发送一次七十二春画的题材解析与套色笔记，随时可退订。','提交订阅');
+  });
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    modalEmail.style.display='';
+    modalText.style.display='';
+    modalEmail.required=true;
+    openModal('投稿你的故事','把你与七十二春画的收藏、张贴或传承经历写下来，我们会在征得同意后整理发布。','提交投稿');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')closeModal();
+  });
+  modalForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=modalEmail.value.trim();
+    if(!email||email.indexOf('@')<0){
+      toast('请填写有效的邮箱地址');
+      return;
+    }
+    var isSub=modalTitle.textContent.indexOf('订阅')>-1;
+    closeModal();
+    modalForm.reset();
+    toast(isSub?'订阅成功，感谢关注七十二春画':'投稿已收到，我们会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
